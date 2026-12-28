@@ -15,10 +15,10 @@ button{font:inherit;background:none;color:inherit;border:0;cursor:pointer}
 header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
 .bar,.brand,nav,.add,.facts>div,.session,.caption,footer a,.section-head,footer .wrap{display:flex;align-items:center}
 .bar{height:calc(var(--header) - 1px);gap:clamp(22px,3vw,44px)}
-.brand{margin-right:auto;flex:none;gap:16px;color:#003366}
+.brand{--space:16px;margin-right:auto;flex:none;gap:var(--space);color:#003366}
 .logo img{display:block;width:182px;height:auto}
-.lab{display:flex;align-items:center;gap:inherit;font-size:24px;line-height:1;font-weight:705;letter-spacing:-.04em;white-space:nowrap}
-.lab::before{content:"";height:1.38em;width:1px;background:#bdc7d1}
+.lab{border-left:1px solid #bdc7d1;padding-left:var(--space);font-size:21px;line-height:1.04;font-weight:675;letter-spacing:-.03em;white-space:nowrap}
+.lab span{display:block}
 .lab:hover{color:var(--blue)}
 nav{gap:clamp(20px,2.8vw,42px);font-size:16px;font-weight:535;height:100%}
 nav a{position:relative;padding:9px 0}
@@ -101,12 +101,16 @@ dialog button svg{transform:rotate(45deg)}
 .notes h4{margin:24px 0 6px}
 .notes p{line-height:1.62}
 .notes p[lang]{margin-top:10px}
+@media(min-width:1121px) and (max-width:1200px){
+  .bar{gap:26px}
+  nav{gap:24px}
+}
 @media(max-width:1120px){
   .wrap{width:90%}
   .bar{gap:26px}
-  .brand{gap:12px}
+  .brand{--space:12px}
   .logo img{width:158px}
-  .lab{font-size:21px}
+  .lab{font-size:18px}
   nav{gap:20px;font-size:15px}
   .agenda{--col:145px}
   .row strong{font-size:17px}
@@ -116,6 +120,8 @@ dialog button svg{transform:rotate(45deg)}
 }
 @media(min-width:891px) and (max-width:970px){
   .bar{gap:16px}
+  .logo img{width:146px}
+  .lab{font-size:17px}
   nav{gap:15px}
   .add{padding-inline:10px;font-size:14px}
 }
@@ -147,9 +153,9 @@ dialog button svg{transform:rotate(45deg)}
   .add{padding:7px 10px;gap:4px;font-size:13px}
   .add svg{width:15px}
   .bar{gap:9px}
-  .brand{gap:10px}
+  .brand{--space:10px}
   .logo img{width:143px}
-  .lab{font-size:19px}
+  .lab{font-size:16px}
   .poster{grid-template-columns:100%;padding:49px 0 38px;gap:36px}
   h1{font-size:clamp(38px,12vw,76px);margin:0 0 24px}
   .facts{gap:7px}
@@ -190,8 +196,8 @@ dialog button svg{transform:rotate(45deg)}
 @media(max-width:510px){
   .bar{gap:6px;width:92%}
   .logo img{width:clamp(120px,36vw,145px)}
-  .lab{font-size:clamp(16px,4.65vw,19px)}
-  .brand{gap:clamp(7px,2.25vw,11px)}
+  .lab{font-size:clamp(13px,4.05vw,16px)}
+  .brand{--space:clamp(7px,2.25vw,11px)}
   .add{padding:0;border:0;justify-content:center;width:36px;height:40px;color:#003366}
   .add span{display:none}
   .add svg{width:22px;height:22px}
