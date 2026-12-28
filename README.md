@@ -1,0 +1,13 @@
+# Agentic AI for Physical and Virtual Worlds
+
+[Workshop website](https://igl-hkust.github.io/agentic-ai-workshop-2027/) · January 8, 2027 · HKUST, Clear Water Bay, Hong Kong
+
+The site runs directly from the root of the main branch on GitHub Pages. To preview locally, run `python3 -m http.server 8000` in this folder and visit http://localhost:8000/.
+
+## Program updates
+
+- Edit the corresponding `.row` in `index.html` to change a talk title or time. The dialog reads this entry automatically.
+- To add an abstract, find the speaker’s `article` by ID. Inside `.notes`, insert `<h4>Abstract</h4><p>…</p>` before the biography.
+- Keep the matching `data-person` keys and article IDs in sync. Update `workshop.ics` (UTC), the sharing metadata and `preview.jpg` if event details change.
+
+Inter is distributed under the SIL Open Font License in OFL.txt. Portraits and speaker information were supplied for this event.

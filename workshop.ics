@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IGL-HKUST//Agentic AI Workshop 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:agentic-ai-workshop-2027@igl-hkust.github.io
+DTSTAMP:20261228T034000Z
+DTSTART:20270108T060000Z
+DTEND:20270108T100000Z
+SUMMARY:Workshop on Agentic AI for Physical and Virtual Worlds
+LOCATION:Room 2404\, Academic Building\, HKUST\,
+  Clear Water Bay\, Hong Kong
+DESCRIPTION:Six invited talks in English and Chinese.\n
+ Session hosts: Prof. Yuan Liu and Prof. Rushi Dai.
+URL:https://igl-hkust.github.io/agentic-ai-workshop-2027/
+END:VEVENT
+END:VCALENDAR
