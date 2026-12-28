@@ -13,15 +13,18 @@ button{font:inherit;background:none;color:inherit;border:0;cursor:pointer}
 .skip{position:fixed;top:-100px;padding:8px 14px;background:white;z-index:40}
 .skip:focus{top:5px}
 header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
-.bar,.logo,nav,.add,.facts>div,.session,.caption,footer a,.section-head,footer .wrap{display:flex;align-items:center}
-.bar{height:calc(var(--header) - 1px);gap:clamp(25px,4vw,58px)}
-.logo{margin-right:auto;flex:none}
-.logo img{display:block;width:265px;height:auto}
+.bar,.brand,nav,.add,.facts>div,.session,.caption,footer a,.section-head,footer .wrap{display:flex;align-items:center}
+.bar{height:calc(var(--header) - 1px);gap:clamp(22px,3vw,44px)}
+.brand{margin-right:auto;flex:none;gap:16px;color:#003366}
+.logo img{display:block;width:182px;height:auto}
+.lab{display:flex;align-items:center;gap:inherit;font-size:24px;line-height:1;font-weight:705;letter-spacing:-.04em;white-space:nowrap}
+.lab::before{content:"";height:1.38em;width:1px;background:#bdc7d1}
+.lab:hover{color:var(--blue)}
 nav{gap:clamp(20px,2.8vw,42px);font-size:16px;font-weight:535;height:100%}
 nav a{position:relative;padding:9px 0}
 nav a:after{content:'';position:absolute;bottom:2px;left:0;width:100%;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .15s}
 nav a:hover:after,nav a[aria-current]:after{transform:scaleX(1)}
-.add{border:1.4px solid var(--ink);padding:9px 15px;gap:7px;font-size:15px;font-weight:590;border-radius:6px;transition:.15s}
+.add{white-space:nowrap;border:1.4px solid var(--ink);padding:9px 15px;gap:7px;font-size:15px;font-weight:590;border-radius:6px;transition:.15s}
 .add svg{width:18px;height:18px;stroke-width:2}
 .add:hover{background:var(--ink);color:white}
 #menu{display:none}
@@ -77,6 +80,11 @@ article:target .notes{display:block}
 .hosts .caption,.detail .caption{padding:0}
 .hosts .caption p,footer{color:#c7cad2}
 .hosts .caption svg{border:none;margin-left:8px}
+.support{border-top:1px solid #464a53;margin-top:44px;padding-top:30px}
+.support h3{font-size:clamp(22px,2vw,26px)}
+.credits{display:grid;grid-template-columns:repeat(2,1fr);gap:4%;margin-top:22px}
+.credits strong{font-size:clamp(17px,1.6vw,20px);font-weight:580;line-height:1.35;letter-spacing:-.015em}
+.credits span{display:block;color:#c7cad2;font-size:16px;margin-top:3px}
 footer .wrap{border-top:1px solid #464a53;padding:30px 0;font-size:15px;gap:18px}
 footer a{gap:6px}
 footer a:hover{color:white}
@@ -96,7 +104,9 @@ dialog button svg{transform:rotate(45deg)}
 @media(max-width:1120px){
   .wrap{width:90%}
   .bar{gap:26px}
-  .logo img{width:220px}
+  .brand{gap:12px}
+  .logo img{width:158px}
+  .lab{font-size:21px}
   nav{gap:20px;font-size:15px}
   .agenda{--col:145px}
   .row strong{font-size:17px}
@@ -104,10 +114,15 @@ dialog button svg{transform:rotate(45deg)}
   .intro{grid-template-columns:38% 62%}
   .facts>div{font-size:16px}
 }
+@media(min-width:891px) and (max-width:970px){
+  .bar{gap:16px}
+  nav{gap:15px}
+  .add{padding-inline:10px;font-size:14px}
+}
 @media(max-width:890px){
   :root{--header:68px}
   .bar{gap:18px}
-  .logo img{width:223px}
+  .logo img{width:151px}
   #menu{display:grid;width:34px;height:42px;align-content:center;gap:6px}
   #menu span{height:2px;background:currentColor;width:22px}
   #menu[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
@@ -132,7 +147,9 @@ dialog button svg{transform:rotate(45deg)}
   .add{padding:7px 10px;gap:4px;font-size:13px}
   .add svg{width:15px}
   .bar{gap:9px}
-  .logo img{width:clamp(147px,46vw,210px)}
+  .brand{gap:10px}
+  .logo img{width:143px}
+  .lab{font-size:19px}
   .poster{grid-template-columns:100%;padding:49px 0 38px;gap:36px}
   h1{font-size:clamp(38px,12vw,76px);margin:0 0 24px}
   .facts{gap:7px}
@@ -159,6 +176,9 @@ dialog button svg{transform:rotate(45deg)}
   .caption p{font-size:14px}
   h3{font-size:clamp(16px,4.45vw,21px)}
   .hosts{grid-template-columns:1fr;gap:25px}
+  .support{margin-top:30px;padding-top:25px}
+  .credits{grid-template-columns:1fr;gap:17px;margin-top:16px}
+  .credits span{font-size:14px}
   .hosts h3,.detail h3{font-size:21px}
   footer .wrap{font-size:13px}
   .detail{padding:30px 22px;font-size:16px}
@@ -167,10 +187,16 @@ dialog button svg{transform:rotate(45deg)}
   .detail strong{font-size:21px}
   dialog form{margin:8px 8px 0 0}
 }
+@media(max-width:510px){
+  .bar{gap:6px;width:92%}
+  .logo img{width:clamp(120px,36vw,145px)}
+  .lab{font-size:clamp(16px,4.65vw,19px)}
+  .brand{gap:clamp(7px,2.25vw,11px)}
+  .add{padding:0;border:0;justify-content:center;width:36px;height:40px;color:#003366}
+  .add span{display:none}
+  .add svg{width:22px;height:22px}
+}
 @media(max-width:400px){
-  .add svg{display:none}
-  .add{font-size:12px;padding:6px}
-  .bar{gap:4px}
   .people .caption svg{display:none}
   .facts>div{gap:.36em}
   footer .wrap{flex-wrap:wrap}

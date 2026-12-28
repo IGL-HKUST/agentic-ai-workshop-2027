@@ -12,4 +12,4 @@ The site runs directly from the root of the main branch on GitHub Pages. To prev
 
 Inter is distributed under the SIL Open Font License in OFL.txt. Portraits and speaker information were supplied for this event.
 
-The [HKUST signature](https://brand.hkust.edu.hk/sites/default/files/bm_folder/HKUST_Brand_guideline.pdf#page=31) uses the official English Horizontal 01 artwork from page 28 of the HKUST Brand Guidelines.
+The [three-line HKUST signature](https://brand.hkust.edu.hk/profiles/ust/modules/custom/hkust_signature_affiliate/assets/images/ust.svg) is the standard English combination logo from the [HKUST Brand Guidelines, page 28](https://brand.hkust.edu.hk/sites/default/files/bm_folder/HKUST_Brand_guideline.pdf#page=31).
