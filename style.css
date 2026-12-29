@@ -29,7 +29,7 @@ nav a:hover:after,nav a[aria-current]:after{transform:scaleX(1)}
 .add:hover{background:var(--ink);color:white}
 #menu{display:none}
 .hero{background:var(--paper);border-bottom:1px solid var(--line)}
-.poster{display:grid;grid-template-columns:53% 47%;align-items:center;padding:clamp(54px,5.15vw,75px) 0 clamp(56px,5.4vw,78px)}
+.poster{display:grid;grid-template-columns:53% 47%;align-items:center;padding:clamp(38px,3.4vw,48px) 0}
 h1{font-size:min(6.36vw,89px);line-height:1.005;letter-spacing:-.041em;word-spacing:.025em;font-weight:745;margin:0 0 0 -.042em}
 em{font-style:normal;color:var(--accent)}
 .subtitle{font-size:clamp(19px,2.05vw,29px);line-height:1.22;font-weight:565;letter-spacing:-.026em;margin:22px 0 32px;max-width:25em;text-wrap:balance}
@@ -37,7 +37,7 @@ em{font-style:normal;color:var(--accent)}
 .facts>div{gap:.65em;line-height:1.45;letter-spacing:-.013em;font-size:clamp(17px,1.52vw,21px);font-weight:545}
 .facts b{font-weight:500;color:#757b86}
 .facts svg{color:var(--green);width:1.1em;height:1.1em;stroke-width:2;margin-right:.05em}
-picture{width:104%;display:block;mix-blend-mode:multiply;transform:translate(0,1.5%)}
+picture{width:100%;display:block;mix-blend-mode:multiply}
 picture img{display:block;width:100%;height:auto}
 section{padding:clamp(65px,6.2vw,92px) 0}
 h2{font-size:clamp(45px,4.45vw,64px);font-weight:725;letter-spacing:-.04em;line-height:1.07;margin-left:-.035em}
@@ -178,7 +178,7 @@ dialog button svg{transform:rotate(45deg)}
   h1{font-size:clamp(38px,12vw,76px);margin:0}
   .facts{gap:7px}
   .facts>div{font-size:clamp(13px,3.75vw,18px);gap:.5em}
-  picture{width:94%;max-width:400px;margin:auto;transform:none}
+  picture{width:94%;max-width:400px;margin:auto}
   section{padding:52px 0}
   h2{font-size:42px}
   .copy{font-size:17px}
